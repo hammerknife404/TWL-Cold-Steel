@@ -1,7 +1,11 @@
 # Decisions
 
 **Last updated:** 2026-12-30  
-**Baseline:** *The Living World* 1.4.3 (220 mods)
+**Baseline:** *The Living World* 1.4.3 (222 mods)
+
+> **How this is tracked:** this file holds what was decided and why. Git holds what changed and when: one commit per cut group or addition, with `modlist.txt` listing every jar and its checksum.
+
+> **Session Note (2026-12-30, build start):** All 12 cut groups are done, each committed after a launch to the main menu. No world has been loaded yet. Counts below now come from the actual mod folder: the baseline was 222 mods rather than 220, and 64 were cut rather than 67.
 
 > **Session Note (2026-12-30):** Finalized the pack name as *The Living World: Cold Steel* (dropped "Iron" to avoid reference mixups with Iron's Spells and Apocrypha, and to match Immersive Engineering's literal steel progression). Replaced remaining `v3` references with *Cold Steel*. Noted that default configs will not stay default and each change's rationale will be documented as playtesting dictates.
 
@@ -9,10 +13,10 @@
 
 | | Mods |
 | ------ | ------ |
-| Kept from 1.4.3 | 153 |
-| Cut from 1.4.3 | 67 |
-| Planned additions | 9 |
-| **First build** | **162** |
+| Kept from 1.4.3 | 158 |
+| Cut from 1.4.3 | 64 |
+| Planned additions | 8 decided, 1 leaning |
+| **First build** | **166** (167 with Default World Type) |
 
 **Status words:** *Decided* is settled. *Leaning* is likely but not final. *Proposed* is a suggestion nobody has agreed to yet.
 
@@ -51,22 +55,24 @@
 
 ---
 
-## Cuts (67 across 12 Ordered Commit Groups)
+## Cuts (64 across 12 Commit Groups) — Done
 
-Commit one cut group at a time starting from the 1.4.3 baseline, with a boot check after each group:
+Groups are numbered by plan, not by commit order.
 
-1. **Create** (6 mods) — Oversaturated; competes with a single industrial lane.
-2. **Cataclysm & Spellbooks** (11 mods) — Removes competing endgame boss ladders and face-tank gear.
-3. **High Tech** (7 mods) — Mekanism, Oritech, and futuristic tech break the grounded frontier ceiling.
-4. **Early Flight** (3 mods) — Preserves geography and keeps raising a dragon from an egg as the late-game payoff.
-5. **Logistics Duplicates** (6 mods) — Enforces "one job, one mod" (e.g., Tom's Simple Storage, Pipez).
-6. **Workshop Shortcuts** (3 mods) — Protects Immersive Engineering's progression loop.
-7. **Enchanted: Witchcraft** (3 mods) — Keeps magic split cleanly into two lanes: Iron's Spells and Roots Classic.
-8. **Homestead Shortcuts & Dupes** (8 mods) — Protects the core Homestead loop.
-9. **Dragon Meal Taming & Gear** (5 mods) — Raising a dragon from an egg is the stronger story.
-10. **Resource-Pack Loaders** (10 mods) — Trims unnecessary client/loader overhead.
-11. **Dead-Weight Libraries** (3 mods) — Removes orphaned dependencies from earlier cuts.
-12. **Tone & Clutter** *(Session 2026-12-29)* (2 mods) — **Ribbits** (grittier tone; swamps already crowded) and **Magic Vibe Decorations** (expensive, unused decor; JEI clutter).
+| # | Group | Mods | Why |
+| ------ | ------ | ------ | ------ |
+| 1 | Create (7) | Create, Create Contraption Terminals, Create Jetpack, Northstar, Ice and Fire Create, Colorwheel, EMF Compat: Create | Oversaturated; competes with a single industrial lane |
+| 2 | Cataclysm & Spellbooks (11) | L_Ender's Cataclysm, Cataclysm Compat, Cataclysm Fortresses, Cataclysm Tools, Cataclysm Weaponery, Cataclysm: Spellbooks, both Better Combat patches for it, Lionfish API, Ace's Spell Utils, AzureLib | Removes the competing boss ladder and face-tank gear |
+| 3 | High Tech (7) | Oritech, Athena, Just Dire Things, JustDynaThings, Mining Gadgets, Building Gadgets 2, Charging Gadgets | Futuristic tech breaks the grounded frontier ceiling |
+| 4 | Early Flight (3) | Immersive Aircraft, Immersive Machinery, Brooms | Preserves geography; keeps raising a dragon as the late-game payoff |
+| 5 | Logistics Duplicates (6) | Tom's Simple Storage, Pipez, Tank Storage, Simple Magnets, Chunk Loaders, SuperMartijn642's Core Lib | One job, one mod |
+| 6 | Workshop Shortcuts (3) | Iron Furnaces, Just Hammers, Multitool | Protects Immersive Engineering's progression |
+| 7 | Enchanted: Witchcraft (3) | Enchanted, Modopedia, State Observer | Keeps magic to two lanes: Iron's Spells and Roots Classic |
+| 8 | Homestead Shortcuts & Dupes (7) | Cherry Grove Starter House, Craftable Bases, Nether Wart Block, Deimos, Chorus Fruit Drops Nearby, Collective, Sit Datapack | Protects the core Homestead loop. bl4ck's Sit covers sitting |
+| 9 | Dragon Meal Taming & Gear (3) | Dragon Meal Taming, Fortishields, Charm of Undying | Raising a dragon from an egg is the stronger story |
+| 10 | Resource-Pack Loaders (9) | Entity Model Features, Entity Texture Features, EMF Compat (Core, Better Combat, Carry On, Iron's Spells, Supplementaries), CIT Resewn, Fusion | Unnecessary client overhead |
+| 11 | Dead-Weight Libraries (3) | Lodestone, Konkrete, Potentials | No other mod in the pack used them |
+| 12 | Tone & Clutter (2) | Ribbits, Magic Vibe Decorations | Grittier tone; JEI clutter |
 
 ---
 
@@ -80,6 +86,10 @@ Commit one cut group at a time starting from the 1.4.3 baseline, with a boot che
 | Easy Arcane | Allows Peaceful-mode players to craft ink |
 | Hooked | Grounded mobility |
 | Artifacts | Curios survivability heading into the Dreadlands without Cataclysm gear |
+| LibrarianLib | Looks unused, but Hooked requires it |
+| Polytone | Kept over Fusion: the Ashen textures include Polytone files, and nothing left used Fusion |
+
+Also reviewed during the cuts and kept, reasons still to be written down: Disenchanting Table (with MonoLib), Anvil Never Too Expensive, Potion Stacks, Global XP, Medieval Buildings, Craftable Saddles, Craftable Horse Armor. Craftable Name Tag is still in but hasn't been decided.
 
 ---
 
@@ -121,6 +131,8 @@ Don't add these back without a new reason.
 
 ## Repo Hygiene
 
+* Keep Ice and Fire at 2.2.3 or later but below 2.3: Dread Patch and Dragon Armor Enchants won't load outside that range.
+* Never commit mod jars. Track `.index` metadata and `modlist.txt` (regenerate with `tools/modlist.sh`).
 * Start from *The Living World* 1.4.3 as-is, then commit one cut group at a time with a boot check after each.
 * Rebuild configs cleanly rather than copying the v1 folder.
 * Export only deliberate files.
@@ -134,11 +146,12 @@ Don't add these back without a new reason.
 ### Open Audits
 * [ ] Audit Peaceful-mode progression beyond ink (hostile-mob drop bottlenecks in IE, Waystones, Roots Classic, Iron's Spells, and Sophisticated upgrades).
 * [ ] Apply the "one job, one mod" test to **Phantom Storage** (document its rationale under *Kept on Purpose* or cut it).
-* [ ] Audit the 28 kept libraries after Cut Group 11 for orphans.
+* [ ] Audit the remaining libraries for orphans after the cuts.
 * [ ] Skim remaining TrimsEffects trims beyond Raiser to ensure none bypass progression.
 * [ ] Decide whether to promote the IE Railgun/Revolver balance proposals into the Settings table.
 
 ### To Test in Game
+* [ ] Load a throwaway world on the cut-down mod set and check the log for recipe, loot, and worldgen errors.
 * [ ] Summons: raise undead and travel >25 blocks (one teleport is normal; re-emerging is not).
 * [ ] Mobs popping in: retest with Entity Culling `tickCulling` set to `false`.
 * [ ] Better Combat animations on Guard Villagers, the Dread, Ice and Fire weapons, IE tools/weapons, and troll weapons; check Guard FF Patch / No Summon Aggro with AoE spells and IE turrets.
