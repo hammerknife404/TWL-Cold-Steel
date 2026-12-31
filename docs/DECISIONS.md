@@ -123,6 +123,12 @@ Don't add these back without a new reason.
 ## Additions to Revisit
 
 * **Pre-WorldGen Bucket (Lock Before First World):** Overworld terrain overhaul (*ReTerraForged: From the Ashes* frontrunner, *Tectonic v3*, *Lithosphere*), *Serene Seasons + GlitchCore*, *AstikorCarts Redux*, *Small Ships*, *Aquaculture 2*.
+  * **Terrain research (2026-12-30, undecided, nothing installed or tested):** The world test, Decor and config work wait for this choice.
+    * *Tectonic* 3.0.28: mature, 1.21.1 officially supported, works with TerraBlender biome mods. Mountains can approach the build limit. Needs Lithostitched.
+    * *FreeTerraForged* 1.0.0 (new candidate): settleable river valleys, continent and biome scale settings. Much less proven, 2.0 planned.
+    * *ReTerraForged: From the Ashes* 0.0.48: about two months old and changing quickly; current 1.21.1 build not confirmed.
+    * *Lithosphere* 1.9: closed license, no public source, fewest documented settings.
+    * Suggested, not agreed: compare Tectonic and FreeTerraForged in throwaway worlds, and drop vanilla Large Biomes.
 * **Mid-Save Safe Polish Bucket (Revisit Later):** *AmbientSounds + CreativeCore*, *LambDynamicLights*, *Exposure*, *Brewin' and Chewin'*, Construction Wand port, *Distant Horizons*, *Fresh Animations + EMF/ETF* (only after summons behave cleanly).
 
 ---
