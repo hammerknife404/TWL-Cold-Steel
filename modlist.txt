@@ -50,6 +50,8 @@ bf93a85422a6b457358c3b56352641a97ec09cc37dec18b2cedcac2bd1ff9bec  YungsBridges-1
 0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d  YungsExtras-1.21.1-NeoForge-5.1.1.jar
 a6487691e22cb3405256453d2496ee74aae824ae865b0ec57654380686993a53  YungsMenuTweaks-1.21.1-NeoForge-2.1.2.jar
 fb7d7e4b92992e264fa1515e978297ff5c54dc9d20d94f0616d839c7e1aee837  actuallyharvest-1.21.1-neoforge-1.1.7.6-NEOFORGE.jar
+dde5092445b2e1b93cd700036aa7fd81679b4157d4a661006ae96514cd8e2988  almostunified-neoforge-1.21.1-1.5.1.jar
+5b2e69e4ea59c91531915a96122b7debcbacb1498fa9d126fb3ef63716ce4ab1  almostunified_ie-neoforge-1.21.1-1.0.1.jar
 6bb2beade81b94437d8d171841449084dc42a1dcbc4496f84a0a42c4c0d8229f  amendments-1.21-2.3.7-neoforge.jar
 236e7b7f789a08e5393c0b1570ffe4e77f4719cc818a0b41f0454850c1e5ffe2  animal_feeding_trough-1.1.2+1.21-neoforge.jar
 a416cb33333d7a489c7a7314e918f564787838630b014c281b83adde014457d0  another_furniture-neoforge-4.0.3.jar

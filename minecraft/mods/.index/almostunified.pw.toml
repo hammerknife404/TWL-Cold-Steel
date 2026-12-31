@@ -1,0 +1,17 @@
+filename = 'almostunified-neoforge-1.21.1-1.5.1.jar'
+name = 'Almost Unified'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-1.5.1+neoforge'
+
+[download]
+hash = '0ccbc2ccea982b2f50bdd0dda33f305b5587fb881a9497e0d2707bc47684656759519ea8b50d295c8c5002efdd897a79f11b4a415700df3dc8e70c9b9d1c5a38'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sdaSaQEz/versions/SVYZZ9Ia/almostunified-neoforge-1.21.1-1.5.1.jar'
+
+[update.modrinth]
+mod-id = 'sdaSaQEz'
+version = 'SVYZZ9Ia'
