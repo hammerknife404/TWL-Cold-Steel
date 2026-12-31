@@ -59,16 +59,13 @@ a416cb33333d7a489c7a7314e918f564787838630b014c281b83adde014457d0  another_furnit
 aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0  architectury-13.0.12-neoforge.jar
 e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6  artifacts-neoforge-13.2.5.jar
 35d78685a703a2d76164794cdc97a6524dcebba38b86de1c3bae9c2ea6c882e1  asphodel_api-1.5.0+1.21.1-neoforge.jar
-43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5  athena-neoforge-1.21.1-4.0.6.jar
 b2b20f3d44e824071284c14de3f4d3323d420e1c450040b339a5c37d2c382ad4  attributefix-neoforge-1.21.1-21.1.3.jar
 5d1a394e28b9b18f8b7a6fe76005136d0e9c0339657e8ee5f44e462a9dd14b0d  baguettelib-1.21.1-NeoForge-2.0.9.jar
 41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5  balm-neoforge-1.21.1-21.0.68.jar
 d8d0b9849048954f709f314600a64b6cc948609c4e0176ee288e928bee1046e9  better_mob_combat_reimagined-1.1.24.jar
 0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a  bettercombat-neoforge-2.4.0+1.21.1.jar
 19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76  bookshelf-neoforge-1.21.1-21.1.81.jar
-cddd7b4345fdc38a4fc2ec0d85b55fd374d19f9edaf652747b95cb7881a72cce  buildinggadgets2-21.1.1.jar
 de96ef570ae18bdc32d9a9a02e5ff90dfffaf1e04fe3dbe4c8989d7cdb3285b8  carryon-neoforge-1.21.1-2.2.8.jar
-411bae6c95c1c4ab19e0431785341dabe39b6eaf5f132abd00514264243ba2ac  charginggadgets-1.14.1.jar
 361bb87bb0cd0881ab5d1f469595c26c49992d4ed965f2631015135d61f515d1  charmofundying-neoforge-9.1.0+1.21.1.jar
 da32dd96e0a75a555eaa8fe60073895b3baa1776189500a18b517d9ab7967f72  cherry_grove_starter_house-1.0.1-neoforge-1.21.1.jar
 0010eda92812e9f68b028dd8aa91c33edbd03ce36f800f58d58fee3cc91c9b0d  chorusfruitdropsnearby-1.21.1-1.3.jar
@@ -134,8 +131,6 @@ a931fe7d7418c94d37eb8685c71a45507c2307b2e335680d9d12834db344a31f  jearchaeology-
 4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2  journeymap-neoforge-1.21.1-6.0.11.jar
 95af332af250f97fe2d9d288fe6b2057c266673a388348bf33756b0b693ace15  jupiter-2.3.7-1.21.1-neoforge.jar
 59487c8758fd762fcddc58e3b5e8a956de3f6a2115cd1c6f9a915939f5f985d8  just-hammers-neoforge-21.1.4.jar
-6e5f7dd7091cc271fee66b0df62bde2250e8b52397b51dd911f79c088eb22d2f  justdirethings-1.5.7.jar
-3df698e0358a59ae4dd74161de8c8ba5730f92b0ec4c2fbbd9f010557ade8ee3  justdynathings-1.20.8-hotfix1.jar
 6541ebcbaeb6cd6638ce01e509c38122e744e1d849bfdbd94e4097b54cd555d3  justenoughbreeding-neoforge-1.21.1-3.3.1.jar
 791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd  konkrete_neoforge_1.9.9_MC_1.21.jar
 1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de  kotlinforforge-5.13.0-all.jar
@@ -149,7 +144,6 @@ cc961af6a77391628378c1c838e521415fa895062b13def493d27234ca527f3e  lodestone-1.21
 367422cf0768bcdcf3d8ce21ce7c123e8d87022c11085f66f671fef1abc37102  medieval_buildings-1.21.1-1.1.1-neoforge.jar
 f84cc83e968e7b7afd024eff0d2281249a81c0d7940554f3499188648f92d5b5  mezz_config-1.21.1-neoforge-0.7.6-standalone.jar
 1d01f5796b9ae5040ce59eee5908a6e1ef3ce84e0a77f95b2f8d3b66f5de6742  mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar
-01e1b6064959074388485e03828cffaec3f9a702436efe66c0faa296dde54f91  mininggadgets-1.18.8.jar
 494c010b67e0b9dc9f37b0ba648d2898c14ee1b155ebda54bd4a8509e7c0bbfa  modernfix-neoforge-5.29.1+mc1.21.1.jar
 ad3acb63a59fc5d805bb62caebba4dd1076dcd9708ab086c0184eb82ecad0581  modopedia-neoforge-1.21.1-1.1.11.jar
 6d9a639254cb2bc119eb640c0ad26a92f3a8ebf054852f8e80d3aceb3820bd77  monolib-neoforge-1.21.1-4.1.2.jar
@@ -161,7 +155,6 @@ d73bcd535fadf96f8ca332132c29d3b30567b7dde7cf4c9822907b6af7e2e2dd  netherwartbloc
 9282f8598ed2f5be428082f5df42ded7e235812a561c38cd3eda6c496205240d  nosumagro-1.2.0.jar  [local]
 6fc7541451bb539d89eccc0cc33422182ab7955863af743230744293be73b738  notenoughanimations-neoforge-1.12.8-mc1.21.1.jar
 55891dca028337ede5ac540aff8362ecf946c3e00ca39818485eed7636298f96  open-parties-and-claims-neoforge-1.21.1-0.34.1.jar
-6feb1028ae7f24160a3d2f8e1f1cc56e565ea3eb042afb930afa5feb4ec0cdc6  oritech-neoforge-1.21.1-1.2.15.jar
 abf001b95f5cd572954ab4b17c2cd308dcb904a68e91f6ab96672438bffe6d14  peaceful_hunger-neoforge-1.21.1-2.2.2.jar
 748c37817a61aa37a136840428a9a07618f1552d8079ec468bdbc4ebabb03a6e  phantomstorage-3.2.0.jar
 9b37e922443ea3452daeacbfba4bcf69de07692183c4ee09f1d1e82c9fc5cc5f  pipez-neoforge-1.21.1-1.2.31.jar
