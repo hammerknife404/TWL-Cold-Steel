@@ -1,0 +1,17 @@
+filename = 'engineers_delight-neoforge-1.21.1-2.0.0.jar'
+name = 'Engineers Delight'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.0.0'
+
+[download]
+hash = '099ce0057df83b1c5fabede27977b1f5de7d9fab88a1d2394de64e75d3ee7a5f7f4989aea7bae7ee6ec0154cbfe10777bb0b216019e9d6958be006d3b9625435'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4fb7lmRe/versions/TRdTWb8C/engineers_delight-neoforge-1.21.1-2.0.0.jar'
+
+[update.modrinth]
+mod-id = '4fb7lmRe'
+version = 'TRdTWb8C'
