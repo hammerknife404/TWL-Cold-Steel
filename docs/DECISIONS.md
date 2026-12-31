@@ -41,6 +41,20 @@
 
 ## Planned Additions (9)
 
+**Progress (2026-12-30):** 7 of the 8 decided mods are in and boot to the main menu, for 165 mods. Not yet tested in a world.
+
+| Added | Version | Source |
+| ------ | ------ | ------ |
+| Immersive Engineering | 12.4.2-194 | Modrinth |
+| Immersive Posts | 4.3.1-16 | Modrinth |
+| Almost Unified | 1.5.1 | Modrinth |
+| AU: Immersive Engineering | 1.0.1 (beta) | Modrinth |
+| Farmer's Delight | 1.3.5 | Modrinth |
+| Engineer's Delight | 2.0.0 | Modrinth |
+| Immersive Engineering: Fix Pack | 1.1.0 | CurseForge |
+
+**On hold: Immersive Engineer Decor&Controls&Tool Reforged 1.1.67.** Trial launch on 2026-12-30, one run each way at the main menu: startup 25.6 s without it, 36.9 s with it; heap after cleanup about 690 MB without, 1,150 MB with. The jar is 90 MB. Its config only hides items from the creative tab, so removing machines such as the Small Electrical Furnace, Small Lab Furnace or Small Solar Panel would mean removing their recipes ourselves. Open upstream report: issue #93 (slow loading, high memory).
+
 | Mod | Status | Why |
 | ------ | ------ | ------ |
 | Immersive Engineering | Decided | The workshop |
