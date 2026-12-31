@@ -5,7 +5,7 @@
 
 > **How this is tracked:** this file holds what was decided and why. Git holds what changed and when: one commit per cut group or addition, with `modlist.txt` listing every jar and its checksum.
 
-> **Session Note (2026-12-30, build start):** All 12 cut groups are done, each committed after a launch to the main menu. No world has been loaded yet. Counts below now come from the actual mod folder: the baseline was 222 mods rather than 220, and 64 were cut rather than 67.
+> **Session Note (2026-12-30, build start):** All 12 cut groups are done, each committed after a launch to the main menu. An Overworld test followed and came back clean apart from one JEI breeding entry. Counts below now come from the actual mod folder: the baseline was 222 mods rather than 220, and 64 were cut rather than 67.
 
 > **Session Note (2026-12-30):** Finalized the pack name as *The Living World: Cold Steel* (dropped "Iron" to avoid reference mixups with Iron's Spells and Apocrypha, and to match Immersive Engineering's literal steel progression). Replaced remaining `v3` references with *Cold Steel*. Noted that default configs will not stay default and each change's rationale will be documented as playtesting dictates.
 
@@ -150,8 +150,14 @@ Don't add these back without a new reason.
 * [ ] Skim remaining TrimsEffects trims beyond Raiser to ensure none bypass progression.
 * [ ] Decide whether to promote the IE Railgun/Revolver balance proposals into the Settings table.
 
+### Known Log Noise
+* `justenoughbreeding:breeding/iceandfire/lightning_dragon` fails to load because it names an egg item Ice and Fire doesn't have. Only that breeding entry in JEI is affected. Also present in 1.4.3.
+* `Block-attached entity at invalid position` during Overworld generation: hanging decorations (paintings, item frames) that a structure couldn't place. Source structure not identified.
+* `Error loading class` mixin warnings: compat hooks for mods that aren't installed.
+
 ### To Test in Game
-* [ ] Load a throwaway world on the cut-down mod set and check the log for recipe, loot, and worldgen errors.
+* [x] *(2026-12-30)* Load a throwaway Overworld on the 158-mod set. About 2,750 chunks generated, no crash, no loot errors, one broken recipe (see Known Log Noise).
+* [ ] Generate new chunks in the Nether, the End, and the Dreadlands. The first test world never left the Overworld.
 * [ ] Summons: raise undead and travel >25 blocks (one teleport is normal; re-emerging is not).
 * [ ] Mobs popping in: retest with Entity Culling `tickCulling` set to `false`.
 * [ ] Better Combat animations on Guard Villagers, the Dread, Ice and Fire weapons, IE tools/weapons, and troll weapons; check Guard FF Patch / No Summon Aggro with AoE spells and IE turrets.
