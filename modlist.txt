@@ -63,7 +63,6 @@ d8d0b9849048954f709f314600a64b6cc948609c4e0176ee288e928bee1046e9  better_mob_com
 0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a  bettercombat-neoforge-2.4.0+1.21.1.jar
 19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76  bookshelf-neoforge-1.21.1-21.1.81.jar
 de96ef570ae18bdc32d9a9a02e5ff90dfffaf1e04fe3dbe4c8989d7cdb3285b8  carryon-neoforge-1.21.1-2.2.8.jar
-b0447d544c345acb958b611b1fe85d47d9c997a7c7e75a4a14266e8f7e95686f  citresewn-neoforge-1.21.1-0.jar
 a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f  cloth-config-15.0.166-neoforge.jar
 17ed8952aa6d43546fee2b208b0758f6ea736c6501b79811ed18e02fc4c10aa0  comfortable_campfires-2.0.1+1.21.1-neoforge.jar
 6b0fd35a1349107e08a45539adbde9683bb203febc43a3305f6fc4ac73e59615  comforts-neoforge-9.0.5+1.21.1.jar
@@ -82,18 +81,10 @@ eaece070b290e8399d97dfd01f8e4c0d8da5772efe50d97c99343e35b116cb67  dummmmmmy-1.21
 6000692f216faa67f8a6be26fad6dffd54f1c229ee290f355cd42792c4cdbd57  e4mc-neoforge-6.2.3.jar
 3c2cd312381d4ccf06648ebecf02ab1380c6733a998fb667e8ec283d796cd299  easy_arcane-1.0.0-neoforge-1.21.1.jar
 ae1883bee2e863b151c39722303d42e8320d761fa04e6dce9a7943233b0e5053  embers_and_icicles-1.1.1+1.21.1-neoforge.jar
-d8fdf16388b3ba704be4b8f8bc525f1a299f547c8efbceeacb6e599541fb2f7f  emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar
-32485ba62be6607ee49199550973590f3ec866cabddf5a08a039331563ca1ec5  emf_compat_carry_on_neoforge_1.21.1_2.2.0.jar
-2a05e77ca5cc9eaae93aca56983edc4b5eec6db6dfb0f6bf3cd04f4b83dc0572  emf_compat_core_neoforge_1.21.1_2.4.0.jar
-1ef0077f9e22d2d3827b8379393c6e3e7ae70e56d93c97460a4ac5ce2b68a5aa  emf_compat_iron_spells_neoforge_1.21.1_2.1.2.jar
-84ca4e0347546e8b5e9efd3c30677f4ea706b3b5f7501903e578838005df8b15  emf_compat_supplementaries_neoforge_1.21.1_1.1.2.jar
 868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f  enchdesc-neoforge-1.21.1-21.1.11.jar
-98575172d7344b88f7937e9fe7b7ab7e3d407af60b5a5e48b7c60ef0836f2f9a  entity_model_features-3.3.17-1.21-neoforge.jar
-3fd1006be1b25f2d604f2bc4fba8defb3dfa2f40944503be719cd024d8d00553  entity_texture_features-7.2.11-1.21-neoforge.jar
 a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4  entityculling-neoforge-1.12.3-mc1.21.1.jar
 d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8  ferritecore-7.0.3-neoforge.jar
 5e3332e1e08de563939e979f03ee88256b163654312d5f526471cc85aa8768e3  friendlybeacons-1.6.0.jar  [local]
-1f4c39c5d5e5a12205bf8757993a7a509a19c9ec4328b4d28429fc3ba20f85c5  fusion-1.3.19-neoforge-mc1.21.1.jar
 f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee  geckolib-neoforge-1.21.1-4.9.6.jar
 eb99985140447bf721c8ad6f041ce2e9fda692502c6bacae08a1fcdf88dcd1d6  globalxp-neoforge-1.21.1-1.12.jar
 6d11831ee08ae6490188457d03fe7d83ba3113a6fa7ae3d15732f7b0b3732268  glowing-glow-squids-3.jar
