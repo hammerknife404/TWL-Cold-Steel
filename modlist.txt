@@ -20,7 +20,6 @@ b07cb3fe67d1f3bb66daf8836373614153790cfaa8c64fadbf53479d1b33cc54  FallingTree-1.
 940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984  Jade-1.21.1-NeoForge-15.11.0.jar
 1e7ce561f66c90446797e57f836c4459bb0dbc408b6bd551e5e18038774641ae  JadeAddons-1.21.1-NeoForge-6.1.2.jar
 5f7073a3412817bad8bd035318d7d192e8d1d33d96d4ae18f00ecacad02f1f35  JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar
-23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6  L_Ender's Cataclysm 1.21.1-3.33.jar
 0ba72d91b8f701bd7908934d120a4ab15f0ecd3d428ad1cf4792c89050c54f17  MagnumTorch-v21.1.1-1.21.1-NeoForge.jar
 68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b  MouseTweaks-neoforge-mc1.21-2.26.1.jar
 0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c  NaturesCompass-1.21.1-3.4.0-neoforge.jar
@@ -51,7 +50,6 @@ bf93a85422a6b457358c3b56352641a97ec09cc37dec18b2cedcac2bd1ff9bec  YungsBridges-1
 7585587e5cb7859e26189c6ec0a5b829c5c228f095e4e843fa3add61f817dd20  YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar
 0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d  YungsExtras-1.21.1-NeoForge-5.1.1.jar
 a6487691e22cb3405256453d2496ee74aae824ae865b0ec57654380686993a53  YungsMenuTweaks-1.21.1-NeoForge-2.1.2.jar
-8fac6ed778cbb6a7f2ba8ef80e5ca7c8585dabffcdd73b9402457b75f317ff14  aces_spell_utils-1.2.7.5-1.21.1.jar
 fb7d7e4b92992e264fa1515e978297ff5c54dc9d20d94f0616d839c7e1aee837  actuallyharvest-1.21.1-neoforge-1.1.7.6-NEOFORGE.jar
 6bb2beade81b94437d8d171841449084dc42a1dcbc4496f84a0a42c4c0d8229f  amendments-1.21-2.3.7-neoforge.jar
 236e7b7f789a08e5393c0b1570ffe4e77f4719cc818a0b41f0454850c1e5ffe2  animal_feeding_trough-1.1.2+1.21-neoforge.jar
@@ -63,21 +61,13 @@ e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6  artifacts-neof
 35d78685a703a2d76164794cdc97a6524dcebba38b86de1c3bae9c2ea6c882e1  asphodel_api-1.5.0+1.21.1-neoforge.jar
 43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5  athena-neoforge-1.21.1-4.0.6.jar
 b2b20f3d44e824071284c14de3f4d3323d420e1c450040b339a5c37d2c382ad4  attributefix-neoforge-1.21.1-21.1.3.jar
-995c3721731b25856a6254843efcba26cfff1342ee8c218b914be4e0054a9480  azurelib-neo-1.21.1-3.2.15.jar
 5d1a394e28b9b18f8b7a6fe76005136d0e9c0339657e8ee5f44e462a9dd14b0d  baguettelib-1.21.1-NeoForge-2.0.9.jar
 41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5  balm-neoforge-1.21.1-21.0.68.jar
-c7423c36d11a51e756aac5d9d189012a91fce8ef5e8b8de50f6740ce2534f9ee  better-combat-x-cataclysm-spellbooks-compatibility-1.1.jar
 d8d0b9849048954f709f314600a64b6cc948609c4e0176ee288e928bee1046e9  better_mob_combat_reimagined-1.1.24.jar
 0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a  bettercombat-neoforge-2.4.0+1.21.1.jar
 19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76  bookshelf-neoforge-1.21.1-21.1.81.jar
 cddd7b4345fdc38a4fc2ec0d85b55fd374d19f9edaf652747b95cb7881a72cce  buildinggadgets2-21.1.1.jar
 de96ef570ae18bdc32d9a9a02e5ff90dfffaf1e04fe3dbe4c8989d7cdb3285b8  carryon-neoforge-1.21.1-2.2.8.jar
-289c124f1b211334cd3cd50865ee9e2fc4ba306f7225ff6c6d58f7a0f987b557  cataclysm_compat-1.1.0.jar
-46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290  cataclysm_spellbooks-1.1.15-1.21.jar
-7a0fa0c2bb9e32c53ad645421a4dc3a7be99b8149598ed01fd863c94aa19b4e7  cataclysm_tools-2.0.0-neoforge-1.21.1.jar
-244f16c2906c7c53cbebe118ffa2549d91764aaabb044362179e921cbe593f8b  cataclysm_weaponery-3.4.0-neoforge-1.21.1.jar
-a6f4812a9735a55cb1bc2e669a1fa6dc016a162434ada347514aea9a4e39d840  cataclysmfortresses-1.21.1-NeoForge.jar
-03cbcce50a5cafe2ebe5e1eea1de98460da903b6adb96986442745073c0013e9  cataclysmspells_compat.jar
 411bae6c95c1c4ab19e0431785341dabe39b6eaf5f132abd00514264243ba2ac  charginggadgets-1.14.1.jar
 361bb87bb0cd0881ab5d1f469595c26c49992d4ed965f2631015135d61f515d1  charmofundying-neoforge-9.1.0+1.21.1.jar
 da32dd96e0a75a555eaa8fe60073895b3baa1776189500a18b517d9ab7967f72  cherry_grove_starter_house-1.0.1-neoforge-1.21.1.jar
@@ -150,7 +140,6 @@ a931fe7d7418c94d37eb8685c71a45507c2307b2e335680d9d12834db344a31f  jearchaeology-
 791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd  konkrete_neoforge_1.9.9_MC_1.21.jar
 1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de  kotlinforforge-5.13.0-all.jar
 6bd6ccfe2ddf74e0f0f3fac31b22da32380ae0345938ae8c9df85d44a9c7bb3b  librarianlib-5.0.0-neoforge.jar
-aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6  lionfishapi-3.1.jar
 488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757  lithium-neoforge-0.15.4+mc1.21.1.jar
 2e551d075858b39932f6b0114da558d12f94ef503876a58351fc55d72dd39838  livingthings-neoforge-1.21.1-2.3.2.jar
 cc961af6a77391628378c1c838e521415fa895062b13def493d27234ca527f3e  lodestone-1.21.1-1.8.2.jar
