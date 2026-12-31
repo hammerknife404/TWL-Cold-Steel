@@ -117,7 +117,6 @@ d46939101db2bb82a602ad20b9c8e7228da5fbcf24185169ed16e5da19b3cdc9  golemoverhaul-
 f84032d98e6d82383ff4df7f3f673ae3ce1b5b25969677e0db60c9c646aeaf64  hooked-neoforge-2.0.3.jar
 b945b5594a885b15b4b966b1aa6cbe1d392aba9b154a95a43e5731f9f6e01646  inventoryessentials-neoforge-1.21.1-21.1.20.jar
 60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314  iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
-97c0d7c323fda4aa852fdce69bf1250a40323bb9d34ef6c87790e07334d1c2de  ironfurnaces-neoforge-1.21.1-4.3.2.jar
 72fb827ccca66cfb7e81298483e6aeb640bd63f79a44ac8a791bced9be5a1085  irons_lib-1.21.1-2.5.0.jar
 d2b304621019b0a19bbc9e29f497aa94b0448b4a6cc5612e5365ff897867d1af  irons_spellbooks-1.21.1-3.16.5.jar
 08a9bc19795f0a3e95c9f5b1241d489d4aa6c089e54568397cbcca39de3fbae1  irons_spellbooks_tweaks-1.5.0.jar
@@ -127,7 +126,6 @@ a931fe7d7418c94d37eb8685c71a45507c2307b2e335680d9d12834db344a31f  jearchaeology-
 5261d7de1880cfad30ddf609e7337be82fa12369edde01c0ca5096cf08fe7ffe  jmi-neoforge-1.21.1-1.9.1.jar
 4dcafef3a117c7d6a2580e4f9e774241b6a6ba83ec814b1aac3a52130b669eb2  journeymap-neoforge-1.21.1-6.0.11.jar
 95af332af250f97fe2d9d288fe6b2057c266673a388348bf33756b0b693ace15  jupiter-2.3.7-1.21.1-neoforge.jar
-59487c8758fd762fcddc58e3b5e8a956de3f6a2115cd1c6f9a915939f5f985d8  just-hammers-neoforge-21.1.4.jar
 6541ebcbaeb6cd6638ce01e509c38122e744e1d849bfdbd94e4097b54cd555d3  justenoughbreeding-neoforge-1.21.1-3.3.1.jar
 791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd  konkrete_neoforge_1.9.9_MC_1.21.jar
 1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de  kotlinforforge-5.13.0-all.jar
@@ -146,7 +144,6 @@ ad3acb63a59fc5d805bb62caebba4dd1076dcd9708ab086c0184eb82ecad0581  modopedia-neof
 6d9a639254cb2bc119eb640c0ad26a92f3a8ebf054852f8e80d3aceb3820bd77  monolib-neoforge-1.21.1-4.1.2.jar
 7ad98af240f5fd09d78dcd64cea709d27febc342c83edf8f51da3fe21320b8bf  moonlight-1.21.1-3.9.9-neoforge.jar
 fbde3e7f2d0489c465c6b9f1642e53b9ef9b07126b505ab0193fa8679f0466e1  moreculling-neoforge-1.21.1-1.0.11.jar
-eb1f7f51ee5aaba557d0e163b9cf8d4b5030fada1af804253fffa2f6baebb745  multitool-v4.2.2.jar
 88dffb8cf37dbfbcffd856cd3400b7d5aaa1551a0bbb0e7445f4cd41f2404778  nemos-inventory-sorting-NeoForge-1.21.1-1.8.2.1.jar
 d73bcd535fadf96f8ca332132c29d3b30567b7dde7cf4c9822907b6af7e2e2dd  netherwartblock-neoforge-1.21.1-8.jar
 9282f8598ed2f5be428082f5df42ded7e235812a561c38cd3eda6c496205240d  nosumagro-1.2.0.jar  [local]
