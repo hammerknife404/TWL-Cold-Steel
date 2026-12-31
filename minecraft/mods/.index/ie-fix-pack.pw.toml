@@ -1,0 +1,17 @@
+filename = 'ie-fix-pack-1.1.0+1.21.1.jar'
+name = 'Immersive Engineering: Fix Pack'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.0+1.21.1'
+
+[download]
+hash = '6252783ff3f6b1887cfadfd859633ae83efed94b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9233504
+project-id = 1751151
