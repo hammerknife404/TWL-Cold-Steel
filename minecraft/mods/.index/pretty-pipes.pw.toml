@@ -1,0 +1,22 @@
+filename = 'PrettyPipes-1211.23.0-all.jar'
+name = 'PrettyPipes'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1211.23.0'
+
+[download]
+hash = '8144a17a71cc64cff153962d322444c61def58e6183a6d77bb8faba2eb05dcb0f3266e85ac4e331882c9d9c5a36573699c508abe4ab86240c054d992ae6227f5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/XExdLWCQ/versions/uxUiJFcO/PrettyPipes-1211.23.0-all.jar'
+
+[update.modrinth]
+mod-id = 'XExdLWCQ'
+version = 'uxUiJFcO'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'

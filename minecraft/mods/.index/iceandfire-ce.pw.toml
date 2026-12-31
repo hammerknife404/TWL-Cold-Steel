@@ -1,0 +1,42 @@
+filename = 'IceAndFireCE-1.21.1-neoforge-2.2.3.jar'
+name = 'IceAndFire Community Edition'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'IceAndFireCE-1.21.1-neoforge-2.2.3.jar'
+
+[download]
+hash = '1f534ee99ddbad4e82fa44dadac25e1e726e0cc3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10404828
+project-id = 1040076
+
+[[x-prismlauncher-dependencies]]
+addonId = '993166'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '398521'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1010827'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '324717'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1072905'
+type = 'REQUIRED'

@@ -1,0 +1,26 @@
+filename = 'simplemagnets-1.1.13-neoforge-mc1.21.jar'
+name = 'Simple Magnets'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.13-neoforge-mc1.21'
+
+[download]
+hash = '6b4dd97f109af183f72e26fcc9322162089728a118414f590113f84c166fedb1d082cef15d9a2175e55cca07cfd1e4a79ef96ab6e6e95b42d126e703207ddf29'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YyNQVpOu/versions/RuOxHJaV/simplemagnets-1.1.13-neoforge-mc1.21.jar'
+
+[update.modrinth]
+mod-id = 'YyNQVpOu'
+version = 'RuOxHJaV'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'rOUBggPv'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LN9BxssP'
+type = 'REQUIRED'

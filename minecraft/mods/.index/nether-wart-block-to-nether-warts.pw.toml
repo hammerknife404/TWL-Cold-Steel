@@ -1,0 +1,21 @@
+filename = 'netherwartblock-neoforge-1.21.1-8.jar'
+name = 'Nether Wart Blocks to Nether Warts'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'neoforge-1.21.1-8'
+
+[download]
+hash = 'bdc3ee3e06f75dea8a49e08fda4a5efc36eaf79a28b79bda66f6308f97fbbe84f1a0bca9cf25a8c529a1b8cc80ba624378e0333ab0a673d29196bb1882c61ccc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/CahyPDjh/versions/LsRpiepA/netherwartblock-neoforge-1.21.1-8.jar'
+
+[update.modrinth]
+mod-id = 'CahyPDjh'
+version = 'LsRpiepA'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'WQaxNzFg'
+type = 'REQUIRED'

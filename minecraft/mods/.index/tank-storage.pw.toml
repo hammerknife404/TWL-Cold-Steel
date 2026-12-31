@@ -1,0 +1,19 @@
+filename = 'tankstorage-1.1.2+1.21.jar'
+name = 'Tank Storage'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.2+1.21'
+
+[download]
+hash = '872c45d085fb1c7235be044355711975c1ca626a575a32c83299cab659bc67e440805f42323b0cba6fa338dde40a5fa4d4ea5694e5fcc27ed4e674eea31f30ed'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4tkhj6x9/versions/VMN8SnnQ/tankstorage-1.1.2%2B1.21.jar'
+
+[update.modrinth]
+mod-id = '4tkhj6x9'
+version = 'VMN8SnnQ'

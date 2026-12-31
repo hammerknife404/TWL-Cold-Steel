@@ -1,0 +1,39 @@
+filename = 'craftable-horse-armor-by-sumbaii999-1.1.jar'
+name = 'Craftable Horse Armor'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [
+    '1.20.5',
+    '1.20.6',
+    '1.21 Pre-Release 1',
+    '1.21 Pre-Release 2',
+    '1.21 Pre-Release 3',
+    '1.21 Pre-Release 4',
+    '1.21 rc1',
+    '1.21-pre1',
+    '1.21-pre2',
+    '1.21-pre3',
+    '1.21-pre4',
+    '1.21-rc1',
+    '1.21',
+    '1.21.1',
+    '24w18a',
+    '24w19a',
+    '24w19b',
+    '24w20a',
+    '24w21a',
+    '24w21b'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1+mod'
+
+[download]
+hash = '93f0343d4b4205a6d93700a97cab234da20d2db28676a65ad197ef5ddfa9fac80760e0929fb35bda2930bb661d53e6762980ef2e6c6a029a6273c1726c645c35'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kp46XQIc/versions/Lo10IeP8/craftable-horse-armor-by-sumbaii999-1.1.jar'
+
+[update.modrinth]
+mod-id = 'kp46XQIc'
+version = 'Lo10IeP8'

@@ -1,0 +1,34 @@
+filename = 'oritech-neoforge-1.21.1-1.2.15.jar'
+name = 'Oritech'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2.15'
+
+[download]
+hash = 'fee40ad264960e95d504d4f91f266106b818619c64680317a024ff95a5e716ca6d9bbabb09903d96fa251c19598f28f29e4e235615c3ee5a3e9c72a298e7ab8c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4sYI62kA/versions/yx2kjvLF/oritech-neoforge-1.21.1-1.2.15.jar'
+
+[update.modrinth]
+mod-id = '4sYI62kA'
+version = 'yx2kjvLF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'J8MMsNrL'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'b1ZV3DIJ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'REQUIRED'

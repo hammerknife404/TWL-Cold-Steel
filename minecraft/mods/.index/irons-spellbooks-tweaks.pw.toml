@@ -1,0 +1,21 @@
+filename = 'irons_spellbooks_tweaks-1.5.0.jar'
+name = "Iron's Spellbooks Tweaks"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.5.0'
+
+[download]
+hash = 'dfe3f9e25761e9bc404f421465e7393eb48527db5e599a7341c7ad816e36416afafc0c52f5e58608b12b7dcbfba3ec6c2b17f9fcc28e991bd737d628a7f5f2e6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Km6YZ1yF/versions/DoI0OSD6/irons_spellbooks_tweaks-1.5.0.jar'
+
+[update.modrinth]
+mod-id = 'Km6YZ1yF'
+version = 'DoI0OSD6'
+
+[[x-prismlauncher-dependencies]]
+addonId = 's4OWxYQQ'
+type = 'OPTIONAL'

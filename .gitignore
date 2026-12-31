@@ -1,0 +1,16 @@
+# Allowlist: ignore everything, then opt in what the pack tracks.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/tools/
+!/mmc-pack.json
+!/modlist.txt
+!/minecraft/
+/minecraft/*
+!/minecraft/mods/
+/minecraft/mods/*
+!/minecraft/mods/.index/
+# Mod jars are never committed: .index holds the download metadata,
+# modlist.txt records every jar with its sha256.
+*.jar
