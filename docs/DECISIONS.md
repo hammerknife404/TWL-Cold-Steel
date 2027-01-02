@@ -110,6 +110,7 @@ Groups are numbered by plan, not by commit order.
 | Structure Compass | Exploration sanity (may get a harder recipe) |
 | Neat | Friend/foe clarity on player undead summons |
 | Easy Arcane | Allows Peaceful-mode players to craft ink |
+| Phantom Storage | Rewards exploration: the charm starts with only the chest, and the tank, anchor, collector, saddle, gateway and bell each unlock through Nether, End or Allay advancements *(2027-01-02)* |
 | Hooked | Grounded mobility |
 | Artifacts | Curios survivability heading into the Dreadlands without Cataclysm gear |
 | LibrarianLib | Looks unused, but Hooked requires it |
@@ -188,7 +189,7 @@ Don't add these back without a new reason.
 
 ### Open Audits
 * [ ] Audit Peaceful-mode progression beyond ink (hostile-mob drop bottlenecks in IE, Waystones, Roots Classic, Iron's Spells, and Sophisticated upgrades).
-* [ ] Apply the "one job, one mod" test to **Phantom Storage** (document its rationale under *Kept on Purpose* or cut it).
+* [x] *(2027-01-02)* Apply the "one job, one mod" test to **Phantom Storage**. Kept; see *Kept on Purpose*.
 * [ ] Audit the remaining libraries for orphans after the cuts.
 * [ ] Skim remaining TrimsEffects trims beyond Raiser to ensure none bypass progression.
 * [ ] Decide whether to promote the IE Railgun/Revolver balance proposals into the Settings table.
