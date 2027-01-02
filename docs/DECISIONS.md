@@ -41,7 +41,7 @@
 
 ## Planned Additions (9)
 
-**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. A 4.5-minute superflat test on 2027-01-02 logged no crashes or new errors; world generation with these additions is still untested.
+**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. A 4.5-minute superflat test on 2027-01-02 logged no crashes or new errors; nothing looked wrong on screen. A normal Overworld test the same day (Peaceful, about 2,100 finished chunks) also logged no crashes or new errors, and IE ores and Farmer's Delight wild crops generated.
 
 | Added | Version | Source |
 | ------ | ------ | ------ |
@@ -180,7 +180,11 @@ Don't add these back without a new reason.
 * [ ] Skim remaining TrimsEffects trims beyond Raiser to ensure none bypass progression.
 * [ ] Decide whether to promote the IE Railgun/Revolver balance proposals into the Settings table.
 
+* [ ] **Duplicate silver ore:** IE and Ice and Fire silver ore both generate in the Overworld (found 2027-01-02). Almost Unified merges recipes and hides Ice and Fire's silver in JEI, but `loot_unification` is off, so mining gives two kinds of raw silver. Decide whether to unify drops, stop one ore generating, or both.
+
 ### Known Log Noise
+* `Failed to resolve uniform inPaleGarden` / `endFlashFactor0`: Complementary shaders referring to features newer than 1.21.1.
+* `Flywheel backend fell back from 'flywheel:indirect' to 'flywheel:off'`: appears whenever a shaderpack is turned on.
 * `justenoughbreeding:breeding/iceandfire/lightning_dragon` fails to load because it names an egg item Ice and Fire doesn't have. Only that breeding entry in JEI is affected. Also present in 1.4.3.
 * `Block-attached entity at invalid position` during Overworld generation: hanging decorations (paintings, item frames) that a structure couldn't place. Source structure not identified.
 * `Error loading class` mixin warnings: compat hooks for mods that aren't installed.
@@ -195,8 +199,8 @@ Don't add these back without a new reason.
 * [ ] Peaceful Hunger drain with server config set to `"NORMAL"`.
 * [ ] Large Biomes (or terrain mod) on 3–4 seeds: check distance to nearest cold biome/Mausoleum, wild waystone spacing (~40 chunks), and dragon density at `dangerousDistanceLimit: 2000`.
 * [ ] Verify neutral dragons against homestead mobs (Guard Villagers, iron golems, livestock).
-* [ ] IE and Ice and Fire silver cross-recipe compatibility under Almost Unified.
+* [ ] IE and Ice and Fire silver cross-recipe compatibility under Almost Unified. Ice and Fire's silver gear recipes accept any silver ingot or block (checked in the jar 2027-01-02); not yet crafted in game.
 * [ ] Loot and progression curve between first dragon and the Dreadlands.
 * [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world. Small machines stay enabled for now (see Planned Additions).
-* [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** verify wild crop generation, Rich Soil in IE Garden Cloches, and Peaceful Hunger food balance.
-* [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** windmill and water wheel scenes opened without errors on 2027-01-02, shaders off. Still to do: repeat with an Iris shaderpack active and look for rendering glitches.
+* [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** wild crops generate, and cabbage grows on Rich Soil in an IE Garden Cloche (both confirmed 2027-01-02). Still to do: Peaceful Hunger food balance.
+* [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** windmill, water wheel and fluid pump scenes opened without errors on 2027-01-02, all with shaders off. Flywheel switches itself off while a shaderpack is active. Shaders ran for about 45 seconds without a crash; still to do: open Ponder scenes with shaders on.
