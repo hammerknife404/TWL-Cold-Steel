@@ -104,6 +104,7 @@ d46939101db2bb82a602ad20b9c8e7228da5fbcf24185169ed16e5da19b3cdc9  golemoverhaul-
 f84032d98e6d82383ff4df7f3f673ae3ce1b5b25969677e0db60c9c646aeaf64  hooked-neoforge-2.0.3.jar
 3c6ec4e5c3e5e5f507a0dadeafa5273afbed03e9e278020d630ef48be146fcfa  ie-fix-pack-1.1.0+1.21.1.jar
 1d3aa065264635ec10cddba0558240e3f910915071fcf6a71761534cbbb29c75  ie_pondered-1.21.1-0.1.0.jar  [local]
+d363d5c487825541301ca6725572cc2f87aa95f1593a181649d8dfbecafaf801  immersive_engineer_decor_controls_tool_reforged-1.1.67-reconstructed.jar  [local]
 b945b5594a885b15b4b966b1aa6cbe1d392aba9b154a95a43e5731f9f6e01646  inventoryessentials-neoforge-1.21.1-21.1.20.jar
 60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314  iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
 72fb827ccca66cfb7e81298483e6aeb640bd63f79a44ac8a791bced9be5a1085  irons_lib-1.21.1-2.5.0.jar
