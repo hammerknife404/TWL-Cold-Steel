@@ -1,6 +1,6 @@
 # Decisions
 
-**Last updated:** 2026-12-30  
+**Last updated:** 2027-01-02  
 **Baseline:** *The Living World* 1.4.3 (222 mods)
 
 > **How this is tracked:** this file holds what was decided and why. Git holds what changed and when: one commit per cut group or addition, with `modlist.txt` listing every jar and its checksum.
@@ -52,6 +52,11 @@
 | Farmer's Delight | 1.3.5 | Modrinth |
 | Engineer's Delight | 2.0.0 | Modrinth |
 | Immersive Engineering: Fix Pack | 1.1.0 | CurseForge |
+| Immersive Engineering: Pondered | 0.1.0 | Local jar (bundles Pondered Lib) |
+| Ponder | 1.0.92+mc1.21.1 | Create Maven |
+| Flywheel | 1.0.7 | Create Maven |
+
+**Ponder stack (2027-01-02):** IE: Pondered needs Ponder, and Ponder needs Flywheel; Create is not needed. The 2027-01-01 launch failures were Ponder missing, not a version mismatch. All three jars have no `.index` metadata, so Prism won't update them: check [maven.createmod.net](https://maven.createmod.net) by hand. Boots to the main menu alongside Sodium and Iris; not yet tested in a world.
 
 **On hold: Immersive Engineer Decor&Controls&Tool Reforged 1.1.67.** Trial launch on 2026-12-30, one run each way at the main menu: startup 25.6 s without it, 36.9 s with it; heap after cleanup about 690 MB without, 1,150 MB with. The jar is 90 MB. Its config only hides items from the creative tab, so removing machines such as the Small Electrical Furnace, Small Lab Furnace or Small Solar Panel would mean removing their recipes ourselves. Open upstream report: issue #93 (slow loading, high memory).
 
@@ -62,6 +67,8 @@
 | Immersive Engineering: Fix Pack | Decided *(Session 2026-12-29)* | Fixes item duplication and loss. Matters most in multiplayer |
 | Almost Unified | Decided *(Session 2026-12-29)* | IE and Ice and Fire both add silver |
 | AU: Immersive Engineering | Decided *(Session 2026-12-29)* | Almost Unified needs it to cover IE |
+| Immersive Engineering: Pondered | Decided *(Session 2027-01-02)* | In-game animated guides for IE machines, wires and tools (hold W over an item) |
+| Ponder, Flywheel | Decided *(Session 2027-01-02)* | Libraries required by IE: Pondered |
 | Immersive Engineer Decor&Controls&Tool Reforged | Decided *(Session 2026-12-29)* | Workshop decor plus extra dials, knobs, switches, buttons, and tools (bundles Engineer's Decor, Gauges and Switches, and Engineer's Tools) |
 | Farmer's Delight | Decided *(Session 2026-12-29)* | Cooking and farming loop; fills the Homestead food gap alongside Peaceful Hunger |
 | Engineer's Delight | Decided *(Session 2026-12-29)* | Links Farmer's Delight crops and food prep to IE machines (Garden Cloche, Crusher, Squeezer, Bottling Machine, Metal Press, Sawmill) |
@@ -189,3 +196,4 @@ Don't add these back without a new reason.
 * [ ] Loot and progression curve between first dragon and the Dreadlands.
 * [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world and check its config for any utility machines (like the Small Lab Furnace or Electrical Furnace) or tools to disable so they don't undercut IE's progression.
 * [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** verify wild crop generation, Rich Soil in IE Garden Cloches, and Peaceful Hunger food balance.
+* [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** open several IE Ponder scenes, then check for rendering glitches in a world with Sodium, with an Iris shader on and off.
