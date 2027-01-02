@@ -61,6 +61,8 @@
 
 **Kept (2027-01-02): Immersive Engineer Decor&Controls&Tool Reforged 1.1.67.** Was on hold over load time and memory; kept because the small additions are worth it. Installed as a local `-reconstructed` jar with no `.index` metadata, so Prism won't update it. Boots to the main menu with the Ponder stack in 38.9 s. Original trial launch on 2026-12-30, one run each way at the main menu: startup 25.6 s without it, 36.9 s with it; heap after cleanup about 690 MB without, 1,150 MB with. The jar is 90 MB. Its config only hides items from the creative tab, so removing machines such as the Small Electrical Furnace, Small Lab Furnace or Small Solar Panel would mean removing their recipes ourselves. Open upstream report: issue #93 (slow loading, high memory).
 
+**Small machines stay enabled for now (2027-01-02).** From past playthroughs: they are convenient, but small solar does not replace the larger generators, since running the larger machines on it would take dozens of panels. Revisit only if play shows otherwise.
+
 | Mod | Status | Why |
 | ------ | ------ | ------ |
 | Immersive Engineering | Decided | The workshop |
@@ -195,6 +197,6 @@ Don't add these back without a new reason.
 * [ ] Verify neutral dragons against homestead mobs (Guard Villagers, iron golems, livestock).
 * [ ] IE and Ice and Fire silver cross-recipe compatibility under Almost Unified.
 * [ ] Loot and progression curve between first dragon and the Dreadlands.
-* [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world and check its config for any utility machines (like the Small Lab Furnace or Electrical Furnace) or tools to disable so they don't undercut IE's progression.
+* [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world. Small machines stay enabled for now (see Planned Additions).
 * [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** verify wild crop generation, Rich Soil in IE Garden Cloches, and Peaceful Hunger food balance.
 * [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** open several IE Ponder scenes, then check for rendering glitches in a world with Sodium, with an Iris shader on and off.
