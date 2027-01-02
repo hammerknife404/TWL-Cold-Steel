@@ -41,7 +41,7 @@
 
 ## Planned Additions (9)
 
-**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. A 4.5-minute superflat test on 2027-01-02 logged no crashes or new errors; nothing looked wrong on screen. A normal Overworld test the same day (Peaceful, about 2,100 finished chunks) also logged no crashes or new errors, and IE ores and Farmer's Delight wild crops generated.
+**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. A 4.5-minute superflat test on 2027-01-02 logged no crashes or new errors; nothing looked wrong on screen. A normal Overworld test the same day (Peaceful, about 2,100 finished chunks) also logged no crashes or new errors, and IE ores and Farmer's Delight wild crops generated. Tectonic and Lithostitched were added the same day (171 mods).
 
 | Added | Version | Source |
 | ------ | ------ | ------ |
@@ -132,8 +132,8 @@ Don't add these back without a new reason.
 
 ## Additions to Revisit
 
-* **Pre-WorldGen Bucket (Lock Before First World):** Overworld terrain overhaul (*ReTerraForged: From the Ashes* frontrunner, *Tectonic v3*, *Lithosphere*), *Serene Seasons + GlitchCore*, *AstikorCarts Redux*, *Small Ships*, *Aquaculture 2*.
-  * **Terrain research (2026-12-30, undecided, nothing installed or tested):** The world test, Decor and config work wait for this choice.
+* **Pre-WorldGen Bucket (Lock Before First World):** Overworld terrain overhaul (*Tectonic* 3.0.28 chosen for now, 2027-01-02; scale settings still open), *Serene Seasons + GlitchCore*, *AstikorCarts Redux*, *Small Ships*, *Aquaculture 2*.
+  * **Terrain research (started 2026-12-30):** *Tectonic* kept for now (user decision, 2027-01-02) and installed with Lithostitched. The others below were not installed or tested.
     * *Tectonic* 3.0.28: mature, 1.21.1 officially supported, works with TerraBlender biome mods. Mountains can approach the build limit. Needs Lithostitched.
       * **Trial (2027-01-02, Tectonic 3.0.28 + Lithostitched 1.8.1, default settings, Normal difficulty, one seed):** no crashes or new errors over 6,407 finished chunks. Highest sampled ground y 257 of 320, against 194 in the vanilla-terrain `dev_3`. Snow-capped range within sight of spawn; one village spread down a steep slope. Ice dragon roost about 1,060 blocks out; nearest Mausoleum seen about 8,500 blocks out, though only part of the map was generated. `/locate biome minecraft:desert` found nothing and froze the server for 31 s. Distances may already be long enough without Large Biomes.
       * **Second trial (2027-01-02, new seed `8875875846595118538`, same default settings):** again no crashes or new errors, over 7,563 finished chunks. Hot, flat start: desert spawn, badlands and warm ocean; highest sampled ground y 177. `/locate` from about (-1420, -631) found no snowy plains or snowy beach in range, and the nearest frozen peaks were about 4,900 blocks away (about 5,800 from spawn). No Mausoleum in the generated chunks. Biome searches froze the server for 9 to 26 s each.
@@ -141,7 +141,7 @@ Don't add these back without a new reason.
     * *FreeTerraForged* 1.0.0 (new candidate): settleable river valleys, continent and biome scale settings. Much less proven, 2.0 planned.
     * *ReTerraForged: From the Ashes* 0.0.48: about two months old and changing quickly; current 1.21.1 build not confirmed.
     * *Lithosphere* 1.9: closed license, no public source, fewest documented settings.
-    * Suggested, not agreed: compare Tectonic and FreeTerraForged in throwaway worlds, and drop vanilla Large Biomes.
+    * Suggested, not agreed: drop vanilla Large Biomes, since Tectonic's default climate zones are already that wide.
 * **Mid-Save Safe Polish Bucket (Revisit Later):** *AmbientSounds + CreativeCore*, *LambDynamicLights*, *Exposure*, *Brewin' and Chewin'*, Construction Wand port, *Distant Horizons*, *Fresh Animations + EMF/ETF* (only after summons behave cleanly).
 
 ---
@@ -202,7 +202,7 @@ Don't add these back without a new reason.
 
 ### To Test in Game
 * [x] *(2026-12-30)* Load a throwaway Overworld on the 158-mod set. About 2,750 chunks generated, no crash, no loot errors, one broken recipe (see Known Log Noise).
-* [ ] Generate new chunks in the Nether, the End, and the Dreadlands. The first test world never left the Overworld.
+* [x] *(2027-01-02)* Generate new chunks in the Nether, the End, and the Dreadlands. 15-minute session in `Tectonic_dev_3` with Tectonic installed: about 1,400, 2,400 and 2,700 finished chunks. No crashes, new errors or lag warnings. Nether fortress, bastions and a fire dragon roost generated; four Dreadlands spires generated and one was reached. No End city in the generated chunks, so that is unchecked.
 * [ ] Summons: raise undead and travel >25 blocks (one teleport is normal; re-emerging is not).
 * [ ] Mobs popping in: retest with Entity Culling `tickCulling` set to `false`.
 * [ ] Better Combat animations on Guard Villagers, the Dread, Ice and Fire weapons, IE tools/weapons, and troll weapons; check Guard FF Patch / No Summon Aggro with AoE spells and IE turrets.
