@@ -41,7 +41,7 @@
 
 ## Planned Additions (9)
 
-**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. Not yet tested in a world.
+**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. A 4.5-minute superflat test on 2027-01-02 logged no crashes or new errors; world generation with these additions is still untested.
 
 | Added | Version | Source |
 | ------ | ------ | ------ |
@@ -57,7 +57,7 @@
 | Ponder | 1.0.92+mc1.21.1 | Create Maven |
 | Flywheel | 1.0.7 | Create Maven |
 
-**Ponder stack (2027-01-02):** IE: Pondered needs Ponder, and Ponder needs Flywheel; Create is not needed. The 2027-01-01 launch failures were Ponder missing, not a version mismatch. All three jars have no `.index` metadata, so Prism won't update them: check [maven.createmod.net](https://maven.createmod.net) by hand. Boots to the main menu alongside Sodium and Iris; not yet tested in a world.
+**Ponder stack (2027-01-02):** IE: Pondered needs Ponder, and Ponder needs Flywheel; Create is not needed. The 2027-01-01 launch failures were Ponder missing, not a version mismatch. All three jars have no `.index` metadata, so Prism won't update them: check [maven.createmod.net](https://maven.createmod.net) by hand. Boots alongside Sodium and Iris. The windmill and water wheel scenes opened in a superflat world without errors; no shaderpack was active.
 
 **Kept (2027-01-02): Immersive Engineer Decor&Controls&Tool Reforged 1.1.67.** Was on hold over load time and memory; kept because the small additions are worth it. Installed as a local `-reconstructed` jar with no `.index` metadata, so Prism won't update it. Boots to the main menu with the Ponder stack in 38.9 s. Original trial launch on 2026-12-30, one run each way at the main menu: startup 25.6 s without it, 36.9 s with it; heap after cleanup about 690 MB without, 1,150 MB with. The jar is 90 MB. Its config only hides items from the creative tab, so removing machines such as the Small Electrical Furnace, Small Lab Furnace or Small Solar Panel would mean removing their recipes ourselves. Open upstream report: issue #93 (slow loading, high memory).
 
@@ -199,4 +199,4 @@ Don't add these back without a new reason.
 * [ ] Loot and progression curve between first dragon and the Dreadlands.
 * [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world. Small machines stay enabled for now (see Planned Additions).
 * [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** verify wild crop generation, Rich Soil in IE Garden Cloches, and Peaceful Hunger food balance.
-* [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** open several IE Ponder scenes, then check for rendering glitches in a world with Sodium, with an Iris shader on and off.
+* [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** windmill and water wheel scenes opened without errors on 2027-01-02, shaders off. Still to do: repeat with an Iris shaderpack active and look for rendering glitches.
