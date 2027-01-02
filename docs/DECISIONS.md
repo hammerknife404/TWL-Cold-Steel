@@ -41,7 +41,7 @@
 
 ## Planned Additions (9)
 
-**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. A 4.5-minute superflat test on 2027-01-02 logged no crashes or new errors; nothing looked wrong on screen. A normal Overworld test the same day (Peaceful, about 2,100 finished chunks) also logged no crashes or new errors, and IE ores and Farmer's Delight wild crops generated. Tectonic and Lithostitched were added the same day (171 mods).
+**Progress (2027-01-02):** All 8 originally decided mods are in, plus IE: Pondered, Ponder and Flywheel. Boots to the main menu with 169 mods. A 4.5-minute superflat test on 2027-01-02 logged no crashes or new errors; nothing looked wrong on screen. A normal Overworld test the same day (Peaceful, about 2,100 finished chunks) also logged no crashes or new errors, and IE ores and Farmer's Delight wild crops generated. Tectonic and Lithostitched were added the same day (171 mods; 170 after Magnum Torch was cut).
 
 | Added | Version | Source |
 | ------ | ------ | ------ |
@@ -97,6 +97,8 @@ Groups are numbered by plan, not by commit order.
 | 10 | Resource-Pack Loaders (9) | Entity Model Features, Entity Texture Features, EMF Compat (Core, Better Combat, Carry On, Iron's Spells, Supplementaries), CIT Resewn, Fusion | Unnecessary client overhead |
 | 11 | Dead-Weight Libraries (3) | Lodestone, Konkrete, Potentials | No other mod in the pack used them |
 | 12 | Tone & Clutter (2) | Ribbits, Magic Vibe Decorations | Grittier tone; JEI clutter |
+
+**Later cut (2027-01-02): Magnum Torch.** IE already covers it: a powered Floodlight or Powered Lantern stops hostile mobs spawning within 32 blocks (read from the IE 12.4.2-194 code; `spawnPrevent` is on for both in the server config). Protection now has to be earned through the workshop and kept powered. Mob spawner blocks are not stopped. Puzzles Lib stays; six other mods need it. Not yet tested in game.
 
 ---
 
@@ -212,6 +214,7 @@ Don't add these back without a new reason.
 * [ ] Verify neutral dragons against homestead mobs (Guard Villagers, iron golems, livestock).
 * [ ] IE and Ice and Fire silver cross-recipe compatibility under Almost Unified. Ice and Fire's silver gear recipes accept any silver ingot or block (checked in the jar 2027-01-02); not yet crafted in game.
 * [ ] Loot and progression curve between first dragon and the Dreadlands.
+* [ ] Powered Lantern and Floodlight: no hostile spawns within 32 blocks at night while powered, and spawns return when power is cut.
 * [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world. Small machines stay enabled for now (see Planned Additions).
 * [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** wild crops generate, and cabbage grows on Rich Soil in an IE Garden Cloche (both confirmed 2027-01-02). Still to do: Peaceful Hunger food balance.
 * [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** windmill, water wheel and fluid pump scenes opened without errors on 2027-01-02, all with shaders off. Flywheel switches itself off while a shaderpack is active. Shaders ran for about 45 seconds without a crash; still to do: open Ponder scenes with shaders on.

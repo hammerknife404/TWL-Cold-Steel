@@ -29,7 +29,7 @@ Steps 2 and 3 fill the space Cataclysm leaves behind. The pack does not need ano
 | ------ | ------ |
 | Homesteading | Farmer's Delight, Supplementaries, Another Furniture, Comfortable Campfires, animals and farming |
 | Frontier industry | Immersive Engineering |
-| Protecting home | Guard Villagers, Golem Armor, Friendly Beacons, Magnum Torch |
+| Protecting home | Guard Villagers, Golem Armor, Friendly Beacons, Immersive Engineering's powered lights |
 | Exploration | YUNG's structures, Lootr, Waystones, a big world worth crossing |
 | Two kinds of magic | Iron's Spells for adventuring, Roots Classic for the land |
 | Dragons and the Dread | Ice and Fire, Dread Patch |
