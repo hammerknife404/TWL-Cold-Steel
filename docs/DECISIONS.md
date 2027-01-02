@@ -140,7 +140,7 @@ Don't add these back without a new reason.
     * *Tectonic* 3.0.28: mature, 1.21.1 officially supported, works with TerraBlender biome mods. Mountains can approach the build limit. Needs Lithostitched.
       * **Trial (2027-01-02, Tectonic 3.0.28 + Lithostitched 1.8.1, default settings, Normal difficulty, one seed):** no crashes or new errors over 6,407 finished chunks. Highest sampled ground y 257 of 320, against 194 in the vanilla-terrain `dev_3`. Snow-capped range within sight of spawn; one village spread down a steep slope. Ice dragon roost about 1,060 blocks out; nearest Mausoleum seen about 8,500 blocks out, though only part of the map was generated. `/locate biome minecraft:desert` found nothing and froze the server for 31 s. Distances may already be long enough without Large Biomes.
       * **Second trial (2027-01-02, new seed `8875875846595118538`, same default settings):** again no crashes or new errors, over 7,563 finished chunks. Hot, flat start: desert spawn, badlands and warm ocean; highest sampled ground y 177. `/locate` from about (-1420, -631) found no snowy plains or snowy beach in range, and the nearest frozen peaks were about 4,900 blocks away (about 5,800 from spawn). No Mausoleum in the generated chunks. Biome searches froze the server for 9 to 26 s each.
-      * **Cause of the distances:** Tectonic's default `temperature_scale` and `vegetation_scale` are 0.06; vanilla uses 0.25 on the same noise, and lower means larger. Tectonic's climate zones are therefore about four times vanilla width, the same as Large Biomes. **Set both to 0.12 (user decision, 2027-01-02)**, about twice vanilla width, in `minecraft/config/tectonic.json` (not tracked by git). Not yet tested; compare in a new world on the same seed.
+      * **Cause of the distances:** Tectonic's default `temperature_scale` and `vegetation_scale` are 0.06; vanilla uses 0.25 on the same noise, and lower means larger. Tectonic's climate zones are therefore about four times vanilla width, the same as Large Biomes. **Set both to 0.12 (user decision, 2027-01-02)**, about twice vanilla width, in `minecraft/config/tectonic.json`. Not yet tested; compare in a new world on the same seed.
     * *FreeTerraForged* 1.0.0 (new candidate): settleable river valleys, continent and biome scale settings. Much less proven, 2.0 planned.
     * *ReTerraForged: From the Ashes* 0.0.48: about two months old and changing quickly; current 1.21.1 build not confirmed.
     * *Lithosphere* 1.9: closed license, no public source, fewest documented settings.
@@ -161,6 +161,8 @@ Don't add these back without a new reason.
 | **UI, Perf & Combat** | Structure Compass `locateAsync: true`; Neat `max_distance_without_line_of_sight` to `0` or `1` and disable HP%/armor/attributes; add Better Combat `fallback_compatibility.json` hammer rule for `troll_weapon_(column\|trunk)` |
 | **Leave Alone** | Neutral dragons, Hang Glider durability progression, and 60-minute backups |
 
+**Tuned configs are in git (2027-01-02).** Only files changed on purpose are tracked: `tectonic.json`, `immersiveengineering-server.toml` and `almostunified/unification/materials.json`. To track another, add it to the allowlist in `.gitignore`.
+
 **Applied (2027-01-02): one silver, and it is IE's.** `loot_unification` is `true` in `config/almostunified/unification/materials.json`, with IE ahead of Ice and Fire in `mod_priorities`. It covers every material Almost Unified handles, not only silver.
 
 * Dragon roosts keep their look: silver piles are blocks and still generate. Broken piles and hoard chests should give IE nuggets and ingots instead of Ice and Fire's.
@@ -169,7 +171,7 @@ Don't add these back without a new reason.
 * To undo it for chosen sources, list their loot tables in `ignored_loot_tables` (for example `iceandfire:blocks/silver_pile`).
 * Configs are not tracked in git, so this file has to be included deliberately when exporting.
 
-**Applied (2027-01-02): Immersive Engineering power and wires.** In `minecraft/config/immersiveengineering-server.toml` (not tracked by git). Not yet tested in game.
+**Applied (2027-01-02): Immersive Engineering power and wires.** In `minecraft/config/immersiveengineering-server.toml`. Not yet tested in game.
 * `dynamo_output` 3.0 → 6.0. It scales windmills and water wheels only. A full-sail windmill goes from about 36 to 71 IF/t in clear weather. Keeps the windmill era useful: steel in the arc furnace (about 512 IF/t) needs about 7 windmills instead of 14, and one windmill runs a turret's 64 IF/t idle draw. The diesel generator (4,096 IF/t) still wins easily.
 * Wire `maxLength`: copper 16 → 24, electrum 16 → 32 (insulated versions match), HV 32 → 48, rope and steel cable 32 → 48. Longer spans for Tectonic's valleys. Transfer rates and losses unchanged.
 

@@ -11,6 +11,16 @@
 !/minecraft/mods/
 /minecraft/mods/*
 !/minecraft/mods/.index/
+# Only configs we have tuned on purpose. Add new ones here one by one.
+!/minecraft/config/
+/minecraft/config/*
+!/minecraft/config/tectonic.json
+!/minecraft/config/immersiveengineering-server.toml
+!/minecraft/config/almostunified/
+/minecraft/config/almostunified/*
+!/minecraft/config/almostunified/unification/
+/minecraft/config/almostunified/unification/*
+!/minecraft/config/almostunified/unification/materials.json
 # Mod jars are never committed: .index holds the download metadata,
 # modlist.txt records every jar with its sha256.
 *.jar
