@@ -155,6 +155,14 @@ Don't add these back without a new reason.
 | **UI, Perf & Combat** | Structure Compass `locateAsync: true`; Neat `max_distance_without_line_of_sight` to `0` or `1` and disable HP%/armor/attributes; add Better Combat `fallback_compatibility.json` hammer rule for `troll_weapon_(column\|trunk)` |
 | **Leave Alone** | Neutral dragons, Hang Glider durability progression, and 60-minute backups |
 
+**Applied (2027-01-02): one silver, and it is IE's.** `loot_unification` is `true` in `config/almostunified/unification/materials.json`, with IE ahead of Ice and Fire in `mod_priorities`. It covers every material Almost Unified handles, not only silver.
+
+* Dragon roosts keep their look: silver piles are blocks and still generate. Broken piles and hoard chests should give IE nuggets and ingots instead of Ice and Fire's.
+* Silver piles stay craftable, since the recipe takes any two silver nuggets. Piles, silver gear and dragon armor are not unified, so they stay Ice and Fire's.
+* Known cost: one Scribe villager trade (level 2, 5 silver ingots for 1 emerald) is coded to take Ice and Fire's own ingot, so IE silver probably won't pay for it. Minor; could be fixed in Dread Patch.
+* To undo it for chosen sources, list their loot tables in `ignored_loot_tables` (for example `iceandfire:blocks/silver_pile`).
+* Configs are not tracked in git, so this file has to be included deliberately when exporting.
+
 *Note: Immersive Engineering endgame tuning (Railgun `damage_modifier` 1.5x–1.75x / lower IF consumption, and Revolver AP/Silver bumps) remains an open proposal pending playtesting.*
 
 ---
@@ -180,7 +188,7 @@ Don't add these back without a new reason.
 * [ ] Skim remaining TrimsEffects trims beyond Raiser to ensure none bypass progression.
 * [ ] Decide whether to promote the IE Railgun/Revolver balance proposals into the Settings table.
 
-* [ ] **Duplicate silver ore:** IE and Ice and Fire silver ore both generate in the Overworld (found 2027-01-02). Almost Unified merges recipes and hides Ice and Fire's silver in JEI, but `loot_unification` is off, so mining gives two kinds of raw silver. Decide whether to unify drops, stop one ore generating, or both.
+* [ ] **Duplicate silver ore:** IE and Ice and Fire silver ore both generate in the Overworld (found 2027-01-02). Drops are now unified to IE (see Settings). Both ores still generate; turn one off only if silver feels too plentiful.
 
 ### Known Log Noise
 * `Failed to resolve uniform inPaleGarden` / `endFlashFactor0`: Complementary shaders referring to features newer than 1.21.1.
@@ -204,3 +212,4 @@ Don't add these back without a new reason.
 * [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world. Small machines stay enabled for now (see Planned Additions).
 * [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** wild crops generate, and cabbage grows on Rich Soil in an IE Garden Cloche (both confirmed 2027-01-02). Still to do: Peaceful Hunger food balance.
 * [ ] *(Session 2027-01-02)* **IE: Pondered + Flywheel:** windmill, water wheel and fluid pump scenes opened without errors on 2027-01-02, all with shaders off. Flywheel switches itself off while a shaderpack is active. Shaders ran for about 45 seconds without a crash; still to do: open Ponder scenes with shaders on.
+* [ ] *(Session 2027-01-02)* **Unified silver:** mine both silver ores, break a silver pile with and without Silk Touch, and open an ice dragon roost chest. Expect IE raw silver, nuggets and ingots; Silk Touch should still give the pile.
