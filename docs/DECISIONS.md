@@ -135,6 +135,7 @@ Don't add these back without a new reason.
 * **Pre-WorldGen Bucket (Lock Before First World):** Overworld terrain overhaul (*ReTerraForged: From the Ashes* frontrunner, *Tectonic v3*, *Lithosphere*), *Serene Seasons + GlitchCore*, *AstikorCarts Redux*, *Small Ships*, *Aquaculture 2*.
   * **Terrain research (2026-12-30, undecided, nothing installed or tested):** The world test, Decor and config work wait for this choice.
     * *Tectonic* 3.0.28: mature, 1.21.1 officially supported, works with TerraBlender biome mods. Mountains can approach the build limit. Needs Lithostitched.
+      * **Trial (2027-01-02, Tectonic 3.0.28 + Lithostitched 1.8.1, default settings, Normal difficulty, one seed):** no crashes or new errors over 6,407 finished chunks. Highest sampled ground y 257 of 320, against 194 in the vanilla-terrain `dev_3`. Snow-capped range within sight of spawn; one village spread down a steep slope. Ice dragon roost about 1,060 blocks out; nearest Mausoleum seen about 8,500 blocks out, though only part of the map was generated. `/locate biome minecraft:desert` found nothing and froze the server for 31 s. Distances may already be long enough without Large Biomes.
     * *FreeTerraForged* 1.0.0 (new candidate): settleable river valleys, continent and biome scale settings. Much less proven, 2.0 planned.
     * *ReTerraForged: From the Ashes* 0.0.48: about two months old and changing quickly; current 1.21.1 build not confirmed.
     * *Lithosphere* 1.9: closed license, no public source, fewest documented settings.
