@@ -169,7 +169,11 @@ Don't add these back without a new reason.
 * To undo it for chosen sources, list their loot tables in `ignored_loot_tables` (for example `iceandfire:blocks/silver_pile`).
 * Configs are not tracked in git, so this file has to be included deliberately when exporting.
 
-*Note: Immersive Engineering endgame tuning (Railgun `damage_modifier` 1.5x–1.75x / lower IF consumption, and Revolver AP/Silver bumps) remains an open proposal pending playtesting.*
+**Applied (2027-01-02): Immersive Engineering power and wires.** In `minecraft/config/immersiveengineering-server.toml` (not tracked by git). Not yet tested in game.
+* `dynamo_output` 3.0 → 6.0. It scales windmills and water wheels only. A full-sail windmill goes from about 36 to 71 IF/t in clear weather. Keeps the windmill era useful: steel in the arc furnace (about 512 IF/t) needs about 7 windmills instead of 14, and one windmill runs a turret's 64 IF/t idle draw. The diesel generator (4,096 IF/t) still wins easily.
+* Wire `maxLength`: copper 16 → 24, electrum 16 → 32 (insulated versions match), HV 32 → 48, rope and steel cable 32 → 48. Longer spans for Tectonic's valleys. Transfer rates and losses unchanged.
+
+**Guns stay at default (user decision, 2027-01-02).** Replaces the earlier proposal (railgun 1.5x–1.75x, AP and silver bumps). AP rounds (10) and the railgun (24 with steel rods) ignore armor, so they already need only about 50 and 21 hits for a 500-health elder dragon, and 30 and 13 for the Dread Queen (300 health, 20 armor, 12 toughness), before misses or healing. Silver does 15 against undead: better than AP on lightly armored Dread, worse on Dread Knights.
 
 ---
 
@@ -192,7 +196,7 @@ Don't add these back without a new reason.
 * [x] *(2027-01-02)* Apply the "one job, one mod" test to **Phantom Storage**. Kept; see *Kept on Purpose*.
 * [ ] Audit the remaining libraries for orphans after the cuts.
 * [ ] Skim remaining TrimsEffects trims beyond Raiser to ensure none bypass progression.
-* [ ] Decide whether to promote the IE Railgun/Revolver balance proposals into the Settings table.
+* [x] *(2027-01-02)* IE Railgun/Revolver balance proposals: dropped, guns stay at default (see Settings).
 
 * [ ] **Duplicate silver ore:** IE and Ice and Fire silver ore both generate in the Overworld (found 2027-01-02). Drops are now unified to IE (see Settings). Both ores still generate; turn one off only if silver feels too plentiful.
 
@@ -215,6 +219,7 @@ Don't add these back without a new reason.
 * [ ] Verify neutral dragons against homestead mobs (Guard Villagers, iron golems, livestock).
 * [ ] IE and Ice and Fire silver cross-recipe compatibility under Almost Unified. Ice and Fire's silver gear recipes accept any silver ingot or block (checked in the jar 2027-01-02); not yet crafted in game.
 * [ ] Loot and progression curve between first dragon and the Dreadlands.
+* [ ] IE power and wires: a windmill shows roughly 70 IF/t in clear weather, and the longer spans connect (copper 24, electrum 32, HV 48).
 * [ ] Powered Lantern and Floodlight: no hostile spawns within 32 blocks at night while powered, and spawns return when power is cut.
 * [ ] *(Session 2026-12-29)* **Immersive Engineer Decor&Controls&Tool Reforged:** smoke-test in a throwaway world. Small machines stay enabled for now (see Planned Additions).
 * [ ] *(Session 2026-12-29)* **Farmer's Delight + Engineer's Delight:** wild crops generate, and cabbage grows on Rich Soil in an IE Garden Cloche (both confirmed 2027-01-02). Still to do: Peaceful Hunger food balance.
